@@ -1,7 +1,13 @@
+> [!IMPORTANT]
+> This is an **unofficial fork** of a project originally developed by Vladislav Yarmak ([@Snawoot](https://github.com/Snawoot)).
+> The repository was reconstructed from publicly available sources.
+>
+> It is **not affiliated with, endorsed by, or maintained by the original author**.
+
 windscribe-proxy
 ================
 
-Standalone Windscribe proxy client. Younger brother of [opera-proxy](https://github.com/Snawoot/opera-proxy/).
+Standalone Windscribe proxy client. Younger brother of [opera-proxy](https://github.com/snawoot-proxies-forks/opera-proxy/).
 
 Just run it and it'll start a plain HTTP proxy server forwarding traffic through Windscribe proxies of your choice.
 By default the application listens on 127.0.0.1:28080.
@@ -17,7 +23,7 @@ By default the application listens on 127.0.0.1:28080.
 
 #### Binaries
 
-Pre-built binaries are available [here](https://github.com/Snawoot/windscribe-proxy/releases/latest).
+Pre-built binaries are available [here](https://github.com/snawoot-proxies-forks/windscribe-proxy/releases/latest).
 
 #### Build from source
 
@@ -25,19 +31,6 @@ Alternatively, you may install windscribe-proxy from source. Run the following w
 
 ```
 make install
-```
-
-#### Docker
-
-A docker image is available as well. Here is an example of running windscribe-proxy as a background service:
-
-```sh
-docker run -d \
-    --security-opt no-new-privileges \
-    -p 127.0.0.1:28080:28080 \
-    --restart unless-stopped \
-    --name windscribe-proxy \
-    yarmak/windscribe-proxy
 ```
 
 ## Usage
@@ -83,8 +76,3 @@ windscribe-proxy -list-proxies
 | username | String | username for login |
 | verbosity | Number | logging verbosity (10 - debug, 20 - info, 30 - warning, 40 - error, 50 - critical). Default: `20` |
 | version | - | show program version and exit |
-
-## See also
-
-* [Project wiki](https://github.com/Snawoot/windscribe-proxy/wiki)
-* [Community in Telegram](https://t.me/alternative_proxy)
